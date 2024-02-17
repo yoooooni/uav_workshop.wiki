@@ -1,0 +1,55 @@
+#This is my Report
+
+##day 17/02/2024
+
+**1.What are some of the different names used to describe UAVs/UAS?**
+
+- (UAV) An unmanned aerial vehicle : UAV is a "*flying object or machine*" Known as 'drone'. In other words 'radio controlled vehicle, remotely piloted vehicle, remote controlled vehicle, autonomous controlled vehicle, pilotless vehicle'.
+
+- (UAS) The term unmanned aircraft system : UAS is "*the importance of other elements*" beyond an aircraft system. UAS is a higher concept than UAV.
+
+**2.What are the different types and sizes of UAVs/UAS described in the lecture?**
+- *types of UAVs/UAS* : 
+    1. Fixed Wing, 
+    2. VTOL(Vertical Take-Off and Landing), 
+    3. Hybrid, 
+    4. Aerostat
+- *sizes of UAVs/UAS* :
+    1. Large
+    2. Medium
+    3. Small
+    4. Micro
+
+
+**3.What are some of the key topics covered on the FAA drone certification test?**
+
+- Key topics 
+    1. FAA Drone Laws
+    2. National Airspace System (NAS)
+    3. Reading Sectional Charts
+    4. Airport Operations
+    5. Weather & Micrometeorology
+    6. Flying a Drone at Night
+    7. sUAS Loading and Performance
+    8. Emergency Procedures
+    9. Crew Resource Management
+    10. Radio Communications
+    11. Effects of Drungs & Alchool
+    12. Aeronautical Decision-Making 
+
+
+**4.What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?**
+-Recreational purpose : No pilot license requirements.
+
+-Non recreational/commercial purpose : Must have pilot license requirements.
+
+
+**5.Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?**
+
+-1. All aircraft with a maximum take-off weight exceeding 2kg or all commercial aircraft regardless of weight must be reported to the Korea Transportation Safety Authority (Drone Management Office) and an aircraft report certificate must be issued.
+-2. It is possible to fly without flight approval in the ultralight aircraft airspace (UA), and basically, in other areas, flight is possible after flight approval.
+-3. Unmanned powered aircraft with a maximum take-off weight of 25kg or less may fly without flight approval at an altitude of less than 150m in areas excluding air traffic control and no-flight airspace.
+
+==========Activity Photos==========
+![image](https://github.com/yoooooni/uav_workshop/assets/127206897/953a0594-4449-4d97-a2da-afa65c4d1913)
+
