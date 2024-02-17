@@ -1,6 +1,6 @@
-#This is my Report
+# This is my Report
 
-##day 17/02/2024
+## day 17/02/2024
 
 **1.What are some of the different names used to describe UAVs/UAS?**
 
@@ -51,5 +51,5 @@
 -3. Unmanned powered aircraft with a maximum take-off weight of 25kg or less may fly without flight approval at an altitude of less than 150m in areas excluding air traffic control and no-flight airspace.
 
 ==========Activity Photos==========
-![image](https://github.com/yoooooni/uav_workshop/assets/127206897/953a0594-4449-4d97-a2da-afa65c4d1913)
+![image](https://github.com/yoooooni/uav_workshop/assets/127206897/953a0594-4449-4d97-a2da-afa65c4d1913 | width = 200)
 
