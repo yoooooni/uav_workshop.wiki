@@ -39,6 +39,7 @@
 
 
 **4.What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?**
+
 -Recreational purpose : No pilot license requirements.
 
 -Non recreational/commercial purpose : Must have pilot license requirements.
@@ -47,7 +48,9 @@
 **5.Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?**
 
 -1. All aircraft with a maximum take-off weight exceeding 2kg or all commercial aircraft regardless of weight must be reported to the Korea Transportation Safety Authority (Drone Management Office) and an aircraft report certificate must be issued.
+
 -2. It is possible to fly without flight approval in the ultralight aircraft airspace (UA), and basically, in other areas, flight is possible after flight approval.
+
 -3. Unmanned powered aircraft with a maximum take-off weight of 25kg or less may fly without flight approval at an altitude of less than 150m in areas excluding air traffic control and no-flight airspace.
 
 ==========Activity Photos==========
