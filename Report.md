@@ -56,4 +56,13 @@
 ==========Activity Photos==========
 ![image](https://github.com/yoooooni/uav_workshop/assets/127206897/fe938c55-e32b-4249-847a-308ba84b1497)
 
+## day 18/02/2024
+## day 19/02/2024
+## day 20/02/2024
+## day 21/02/2024
+## day 22/02/2024
+## day 23/02/2024
+
+
+
 
