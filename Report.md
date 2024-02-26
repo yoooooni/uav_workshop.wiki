@@ -3,6 +3,7 @@
 ## day 13/02/2024
 
 **The First day of Workshop**
+
  We flew in the morning from Korea to greet the morning of the United States. It was my first time feeling the time difference. We landed in LA, and We went to 'In N Out Burger' near the airport to settle lunch. I heard that 'In N Out Burger' is one of the 3 big burgers in U.S. I didn't know why until I tried it. It's crazy...
  A few hours later, we flight again to LV. LV is so different atmosphere from LA.
 We unpacked and moved with my friends to see the high-rise buildings. LV's night is so beautiful and wonderful. I can't forget the first night at LV.
@@ -10,6 +11,7 @@ We unpacked and moved with my friends to see the high-rise buildings. LV's night
 ## day 14/02/2024
 
 **The Second day of Workshop and First day at UNLV.**
+
  The school was so beautiful that I saw in American movies. and I surprised the school's system is the structures and automatic doors of the building considering the disabled were very impressive. I think our school must bring the system that consider the disabled. After a simple OT on the first day, I was so tired that I couldn't get out when I came back to my accommodation.
 
 ## day 15/02/2024
